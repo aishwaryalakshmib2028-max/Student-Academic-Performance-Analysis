@@ -2,8 +2,6 @@
 Student academic performance analysis using Python, Pandas and Matplotlib.
 
 
-# Student Academic Performance Analysis
-
 ## Project Overview
 This project focuses on analysing student academic performance using Python. The objective is to explore academic factors, identify performance patterns, and generate meaningful insights from student data.
 
